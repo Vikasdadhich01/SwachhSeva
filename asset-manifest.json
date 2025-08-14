@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/SwachhSeva/static/css/main.dce37620.css",
+    "main.js": "/SwachhSeva/static/js/main.904a6516.js",
+    "static/js/453.a1ab5bdb.chunk.js": "/SwachhSeva/static/js/453.a1ab5bdb.chunk.js",
+    "index.html": "/SwachhSeva/index.html",
+    "main.dce37620.css.map": "/SwachhSeva/static/css/main.dce37620.css.map",
+    "main.904a6516.js.map": "/SwachhSeva/static/js/main.904a6516.js.map",
+    "453.a1ab5bdb.chunk.js.map": "/SwachhSeva/static/js/453.a1ab5bdb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dce37620.css",
+    "static/js/main.904a6516.js"
+  ]
+}
